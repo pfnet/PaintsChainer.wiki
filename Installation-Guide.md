@@ -13,12 +13,12 @@ If not specified, follow instruction from their official website.
 - openCV (Linux): See http://stackoverflow.com/questions/20953273/install-opencv-for-python-3-3 (Build from source)
 - openCV (Anaconda): `conda install -c menpo opencv3` (Pre-built libraries)
 
-- Step by step guide for installing chainer (Windows):
-(Tested on Win10 64-bit, python 3.5)
- - Step1: Install "Microsoft Visual C++ Build Tools". Uninstall "Visual Studio 2015" if you have it.
+#### Step by step guide for installing chainer (Windows, Tested on Win10 64-bit, python 3.5):
+ - Step1: Install "Microsoft Visual C++ Build Tools". Uninstall "Visual Studio 2015" if you have it. (You can install VS2015 after this step)
  - Step2: Install "Nvidia CUDA"
- - Step3: Register and download "NVIDIA Deep Learning SDK"
- - Step4: `pip install chainer --no-cache-dir -vvvv` (<- Do this AT LAST!)
+ - Step3: Register and download "NVIDIA CUDA Deep Neural Network library (cuDNN)" (See https://developer.nvidia.com/cudnn)
+ - Step4: Extract, copy and paste the files in to installed CUDA folder (e.g. `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\`)
+ - Step5: `pip install chainer --no-cache-dir -vvvv` (<- Do this AT LAST!)
 
 If you failed to perform the following steps, you will see this message. Uninstall chainer and install it again.
 ```
@@ -29,9 +29,7 @@ If you failed to perform the following steps, you will see this message. Uninsta
     Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual C++ Build Tools": http://landinghub.visualstudio.com/visual-cpp-build-tools
 ```
 
-
-- Step by step guide for installing chainer (Windows/anaconda3):
-(Tested on Win10 64-bit, Anaconda 4.3.0 with Python 3.5, Visual Studio 2015 Update 3)
+#### Step by step guide for installing chainer (Windows/anaconda3, Tested on Win10 64-bit, Anaconda 4.3.0 with Python 3.5, Visual Studio 2015 Update 3)
  - Step1: Install "Visual Studio 2015"
  - Step2: Install "Anaconda 3" and run `conda update anaconda`
  - Step3: Install "Nvidia CUDA"
