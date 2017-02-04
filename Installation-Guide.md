@@ -35,7 +35,7 @@ If you failed to perform the following steps, you will see this message. Uninsta
  - Step1: Install "Visual Studio 2015"
  - Step2: Install "Anaconda 3" and run `conda update anaconda`
  - Step3: Install "Nvidia CUDA"
- - Step4: Register and download "NVIDIA Deep Learning SDK"
+ - Step4: Register and download "NVIDIA CUDA Deep Neural Network library (cuDNN)" (See https://developer.nvidia.com/cudnn)`
  - Step5: Unzip `cudnn-*-windows*-x64-v**.zip` to any folder
  - Step6: Add a new bat file `run.bat` in `cudnn\cuda` folder, and edit it
  - Step7: Start `run.bat`
