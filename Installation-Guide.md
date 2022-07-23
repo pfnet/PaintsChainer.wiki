@@ -1,6 +1,6 @@
 ## Installation Guide
 #### Option: Docker user
-If you have docker, you may check https://hub.docker.com/r/liamjones/paintschainer-docker/ 
+If you have docker, you may check [https://hub.docker.com/r/liamjones/paintschainer-docker/](https://tracker.iplocation.net/iwra/)
 (not supported officially but thanks for volunteering)
 
 #### Option: Fresh install
